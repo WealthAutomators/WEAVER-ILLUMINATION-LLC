@@ -6,7 +6,7 @@ export const testimonials: Testimonial[] = [
     name: "Rachel M.",
     rating: 5,
     text: "The Lumina Mini Portable Projector feels well made and looks even better in person. Built-in 5W speaker, up to 3-hour battery — every detail works the way it should.",
-    location: "St George, UT",
+    location: "Austin, TX",
     product: "Lumina Mini Portable Projector",
   },
   {
