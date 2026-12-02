@@ -31,7 +31,7 @@ export default function AboutPage() {
               things that make routines a little better and moments a little brighter.
             </p>
             <p className="mt-4">
-              Based in St George, Utah, we bring together quality products across every category in
+              We bring together quality products across every category in
               one calm, curated marketplace. Every item is selected with care, and our team is
               dedicated to making your shopping experience smooth from browsing to checkout.
             </p>

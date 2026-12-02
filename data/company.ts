@@ -5,13 +5,6 @@ export const company = {
   description:
     "A curated marketplace of useful, beautiful products for the spaces and moments that matter — from home and workspace to travel and wellness.",
   email: "weaverilluminationllc@gmail.com",
-  address: {
-    street: "2625 E 1300 S",
-    city: "ST GEORGE",
-    state: "UT",
-    zip: "84790",
-    country: "United States",
-  },
   social: {
     instagram: "https://instagram.com/weaverilluminationllc",
     facebook: "https://facebook.com/weaverilluminationllc",
